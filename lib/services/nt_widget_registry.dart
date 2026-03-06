@@ -1,3 +1,4 @@
+import 'package:elastic_dashboard/widgets/nt_widgets/multi_topic/dynamic_turret.dart';
 import 'package:flutter/material.dart';
 
 import 'package:dot_cast/dot_cast.dart';
@@ -162,6 +163,17 @@ class NTWidgetRegistry {
       widget: VoltageView.new,
       fromJson: VoltageViewModel.fromJson,
       minHeight: _normalSize,
+    );
+
+    registerMultiTopic(
+      name: TurretVisualizer.widgetType,
+      model: TurretModel.new,
+      widget: TurretVisualizer.new,
+      fromJson: TurretModel.fromJson,
+      minWidth: _normalSize * 2,
+      minHeight: _normalSize * 2,
+      defaultWidth: 2,
+      defaultHeight: 2,
     );
 
     registerMultiTopic(
